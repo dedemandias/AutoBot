@@ -147,6 +147,14 @@ src/
 └── app/           Visualizacao (aplicação gráfica), Main (mapa no console) e Laboratorio (experimentos)
 ```
 
+### 📐 Diagrama de Classes
+
+Diagrama UML das classes do projeto (sem a tela gráfica `app.Visualizacao`).
+
+<p align="center">
+  <img src="docs/diagrama-de-classes.png" alt="Diagrama de classes do AutoBot">
+</p>
+
 ## ▶️ Como Rodar no Seu Computador
 
 Precisa do **Java 21** ou mais novo. Primeiro, **entre na pasta do projeto** (onde está a pasta `src`) e compile:
