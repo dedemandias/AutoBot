@@ -153,6 +153,8 @@ Diagrama UML das classes do projeto (sem a tela gráfica `app.Visualizacao`).
 
 <p align="center">
   <img src="docs/diagrama-de-classes.png" alt="Diagrama de classes do AutoBot">
+  <br>
+  <a href="docs/diagrama-de-classes.png">Abrir o diagrama em tamanho real</a>
 </p>
 
 ## ▶️ Como Rodar no Seu Computador
